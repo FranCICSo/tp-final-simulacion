@@ -15,6 +15,9 @@ env/
 # Excel temp files
 ~$*.xlsx
 
+# Videos
+*.mp4
+
 # Mac
 .DS_Store
 
